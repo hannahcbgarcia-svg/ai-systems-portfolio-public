@@ -1,0 +1,334 @@
+{
+  "sources": [
+    {
+      "id": "DEMO-D01",
+      "candidate": "DEMO-01",
+      "name": "Purchase offer",
+      "status": "preliminary",
+      "body": "Property Address: 81 Storyglass Walk\nBorrower: Elowen Fable\nSeller: Alder Kite Company\nPage 1 of 2\n101. Contract sales price 412,000.00\nPage 2 of 2",
+      "assertions": [
+        "ea_7f97e573a89a7d017b4e716b6e846460",
+        "ea_9fe0e8e5e3df588ebf800c81600957c3",
+        "ea_f30e114ad39206c51865f48d2c4c9e8d",
+        "ea_a87a89b281e198b768406ed541501779"
+      ]
+    },
+    {
+      "id": "DEMO-D02",
+      "candidate": "DEMO-01",
+      "name": "Signed counteroffer",
+      "status": "preliminary",
+      "body": "Property Address: 81 Storyglass Walk\nBorrower: Elowen Fable\nSeller: Alder Kite Company\nPage 1 of 2\n101. Contract sales price 426,500.00\nPage 2 of 2",
+      "assertions": [
+        "ea_88db767a61a094abaa6dc9686bef40b9",
+        "ea_0b8dd198152ffdb430ca215d99645bbe",
+        "ea_0e72f9379273d12f2cf23bee664493f7",
+        "ea_eec63d680910ba0c6de28dff16cbb57d"
+      ]
+    },
+    {
+      "id": "DEMO-D03",
+      "candidate": "DEMO-01",
+      "name": "Closing-preparation worksheet",
+      "status": "preliminary",
+      "body": "Property Address: 81 Storyglass Walk\nBorrower: Elowen Fable\nPage 1 of 2\n101. Contract sales price 426,500.00\nPage 2 of 2",
+      "assertions": [
+        "ea_fb40df52fcb05fc47c6824bc965672af",
+        "ea_6572d370a96b518d1e158e1a60112785",
+        "ea_fb9d846b994bcd2ba8ab61d23d65fb0a"
+      ]
+    },
+    {
+      "id": "DEMO-D04",
+      "candidate": "DEMO-01",
+      "name": "Executed settlement statement",
+      "status": "settlement_statement_supported",
+      "body": "Property Address: 81 Storyglass Walk\nBorrower: Elowen Fable\nSeller: Alder Kite Company\nPage 1 of 2\nSettlement Date: September 18, 2032\n101. Contract sales price 426,500.00\nPage 2 of 2",
+      "assertions": [
+        "ea_ab4abf6815c818bac5ab00a03a95ce42",
+        "ea_d94b2046513aacbfd2efc237b8e4c94f",
+        "ea_5a1e5679bf1a0fe9d315bc8a0174156e",
+        "ea_3cf23fa667f046dae2218dae0073ca13",
+        "ea_563431dc5a4b6e288740441af0912495"
+      ]
+    },
+    {
+      "id": "DEMO-D05",
+      "candidate": "DEMO-02",
+      "name": "Earlier file at same address",
+      "status": "preliminary",
+      "body": "Property Address: 81 Storyglass Walk\nBorrower: Mica Fable\nSeller: Sable Orchard Company\nPage 1 of 2\nSettlement Date: August 4, 2030\n101. Contract sales price 398,000.00\nPage 2 of 2",
+      "assertions": [
+        "ea_ac0ae06c2e1816824cab2a451e743fd4",
+        "ea_51db59f2177bd3b693c6ecfa55f42830",
+        "ea_15b0f67dd5d071f313ed6ed2a27c0fac",
+        "ea_20f0af16a782682fa8b3f05e524f0e63",
+        "ea_74c14aaec62fa7b9e7e0934edb9201d5"
+      ]
+    }
+  ],
+  "match": {
+    "result": "needs_human_review",
+    "basis": "same_address_alone_cannot_merge_distinct_events"
+  },
+  "fields": [
+    {
+      "assertion_id": "ea_9fe0e8e5e3df588ebf800c81600957c3",
+      "document": "DEMO-D01",
+      "candidate": "DEMO-01",
+      "version": "V-DEMO-D01",
+      "field": "buyer_party",
+      "value": "Elowen Fable",
+      "status": "extracted_unverified",
+      "page": 1,
+      "anchor": "Borrower: Elowen Fable"
+    },
+    {
+      "assertion_id": "ea_7f97e573a89a7d017b4e716b6e846460",
+      "document": "DEMO-D01",
+      "candidate": "DEMO-01",
+      "version": "V-DEMO-D01",
+      "field": "property_address",
+      "value": "81 Storyglass Walk",
+      "status": "extracted_unverified",
+      "page": 1,
+      "anchor": "Property Address: 81 Storyglass Walk\nBorrower: Elowen Fable\nSeller: Alder Kite Company"
+    },
+    {
+      "assertion_id": "ea_f30e114ad39206c51865f48d2c4c9e8d",
+      "document": "DEMO-D01",
+      "candidate": "DEMO-01",
+      "version": "V-DEMO-D01",
+      "field": "seller_party",
+      "value": "Alder Kite Company",
+      "status": "extracted_unverified",
+      "page": 1,
+      "anchor": "Seller: Alder Kite Company"
+    },
+    {
+      "assertion_id": "ea_a87a89b281e198b768406ed541501779",
+      "document": "DEMO-D01",
+      "candidate": "DEMO-01",
+      "version": "V-DEMO-D01",
+      "field": "sale_price",
+      "value": "412,000.00",
+      "status": "conflicting",
+      "page": 2,
+      "anchor": "101. Contract sales price 412,000.00"
+    },
+    {
+      "assertion_id": "ea_0b8dd198152ffdb430ca215d99645bbe",
+      "document": "DEMO-D02",
+      "candidate": "DEMO-01",
+      "version": "V-DEMO-D02",
+      "field": "buyer_party",
+      "value": "Elowen Fable",
+      "status": "extracted_unverified",
+      "page": 1,
+      "anchor": "Borrower: Elowen Fable"
+    },
+    {
+      "assertion_id": "ea_88db767a61a094abaa6dc9686bef40b9",
+      "document": "DEMO-D02",
+      "candidate": "DEMO-01",
+      "version": "V-DEMO-D02",
+      "field": "property_address",
+      "value": "81 Storyglass Walk",
+      "status": "extracted_unverified",
+      "page": 1,
+      "anchor": "Property Address: 81 Storyglass Walk\nBorrower: Elowen Fable\nSeller: Alder Kite Company"
+    },
+    {
+      "assertion_id": "ea_0e72f9379273d12f2cf23bee664493f7",
+      "document": "DEMO-D02",
+      "candidate": "DEMO-01",
+      "version": "V-DEMO-D02",
+      "field": "seller_party",
+      "value": "Alder Kite Company",
+      "status": "extracted_unverified",
+      "page": 1,
+      "anchor": "Seller: Alder Kite Company"
+    },
+    {
+      "assertion_id": "ea_eec63d680910ba0c6de28dff16cbb57d",
+      "document": "DEMO-D02",
+      "candidate": "DEMO-01",
+      "version": "V-DEMO-D02",
+      "field": "sale_price",
+      "value": "426,500.00",
+      "status": "conflicting",
+      "page": 2,
+      "anchor": "101. Contract sales price 426,500.00"
+    },
+    {
+      "assertion_id": "ea_6572d370a96b518d1e158e1a60112785",
+      "document": "DEMO-D03",
+      "candidate": "DEMO-01",
+      "version": "V-DEMO-D03",
+      "field": "buyer_party",
+      "value": "Elowen Fable",
+      "status": "extracted_unverified",
+      "page": 1,
+      "anchor": "Borrower: Elowen Fable"
+    },
+    {
+      "assertion_id": "ea_fb40df52fcb05fc47c6824bc965672af",
+      "document": "DEMO-D03",
+      "candidate": "DEMO-01",
+      "version": "V-DEMO-D03",
+      "field": "property_address",
+      "value": "81 Storyglass Walk",
+      "status": "extracted_unverified",
+      "page": 1,
+      "anchor": "Property Address: 81 Storyglass Walk\nBorrower: Elowen Fable\nPage 1 of 2"
+    },
+    {
+      "assertion_id": "ea_fb9d846b994bcd2ba8ab61d23d65fb0a",
+      "document": "DEMO-D03",
+      "candidate": "DEMO-01",
+      "version": "V-DEMO-D03",
+      "field": "sale_price",
+      "value": "426,500.00",
+      "status": "conflicting",
+      "page": 2,
+      "anchor": "101. Contract sales price 426,500.00"
+    },
+    {
+      "assertion_id": "ea_d94b2046513aacbfd2efc237b8e4c94f",
+      "document": "DEMO-D04",
+      "candidate": "DEMO-01",
+      "version": "V-DEMO-D04",
+      "field": "buyer_party",
+      "value": "Elowen Fable",
+      "status": "source_located",
+      "page": 1,
+      "anchor": "Borrower: Elowen Fable"
+    },
+    {
+      "assertion_id": "ea_ab4abf6815c818bac5ab00a03a95ce42",
+      "document": "DEMO-D04",
+      "candidate": "DEMO-01",
+      "version": "V-DEMO-D04",
+      "field": "property_address",
+      "value": "81 Storyglass Walk",
+      "status": "source_located",
+      "page": 1,
+      "anchor": "Property Address: 81 Storyglass Walk\nBorrower: Elowen Fable\nSeller: Alder Kite Company"
+    },
+    {
+      "assertion_id": "ea_5a1e5679bf1a0fe9d315bc8a0174156e",
+      "document": "DEMO-D04",
+      "candidate": "DEMO-01",
+      "version": "V-DEMO-D04",
+      "field": "seller_party",
+      "value": "Alder Kite Company",
+      "status": "source_located",
+      "page": 1,
+      "anchor": "Seller: Alder Kite Company"
+    },
+    {
+      "assertion_id": "ea_563431dc5a4b6e288740441af0912495",
+      "document": "DEMO-D04",
+      "candidate": "DEMO-01",
+      "version": "V-DEMO-D04",
+      "field": "sale_price",
+      "value": "426,500.00",
+      "status": "conflicting",
+      "page": 2,
+      "anchor": "101. Contract sales price 426,500.00"
+    },
+    {
+      "assertion_id": "ea_3cf23fa667f046dae2218dae0073ca13",
+      "document": "DEMO-D04",
+      "candidate": "DEMO-01",
+      "version": "V-DEMO-D04",
+      "field": "settlement_date",
+      "value": "September 18, 2032",
+      "status": "source_located",
+      "page": 2,
+      "anchor": "Settlement Date: September 18, 2032"
+    },
+    {
+      "assertion_id": "ea_51db59f2177bd3b693c6ecfa55f42830",
+      "document": "DEMO-D05",
+      "candidate": "DEMO-02",
+      "version": "V-DEMO-D05",
+      "field": "buyer_party",
+      "value": "Mica Fable",
+      "status": "extracted_unverified",
+      "page": 1,
+      "anchor": "Borrower: Mica Fable"
+    },
+    {
+      "assertion_id": "ea_ac0ae06c2e1816824cab2a451e743fd4",
+      "document": "DEMO-D05",
+      "candidate": "DEMO-02",
+      "version": "V-DEMO-D05",
+      "field": "property_address",
+      "value": "81 Storyglass Walk",
+      "status": "extracted_unverified",
+      "page": 1,
+      "anchor": "Property Address: 81 Storyglass Walk\nBorrower: Mica Fable\nSeller: Sable Orchard Company"
+    },
+    {
+      "assertion_id": "ea_15b0f67dd5d071f313ed6ed2a27c0fac",
+      "document": "DEMO-D05",
+      "candidate": "DEMO-02",
+      "version": "V-DEMO-D05",
+      "field": "seller_party",
+      "value": "Sable Orchard Company",
+      "status": "extracted_unverified",
+      "page": 1,
+      "anchor": "Seller: Sable Orchard Company"
+    },
+    {
+      "assertion_id": "ea_74c14aaec62fa7b9e7e0934edb9201d5",
+      "document": "DEMO-D05",
+      "candidate": "DEMO-02",
+      "version": "V-DEMO-D05",
+      "field": "sale_price",
+      "value": "398,000.00",
+      "status": "extracted_unverified",
+      "page": 2,
+      "anchor": "101. Contract sales price 398,000.00"
+    },
+    {
+      "assertion_id": "ea_20f0af16a782682fa8b3f05e524f0e63",
+      "document": "DEMO-D05",
+      "candidate": "DEMO-02",
+      "version": "V-DEMO-D05",
+      "field": "settlement_date",
+      "value": "August 4, 2030",
+      "status": "extracted_unverified",
+      "page": 2,
+      "anchor": "Settlement Date: August 4, 2030"
+    }
+  ],
+  "reviews": [
+    {
+      "candidate": "DEMO-01",
+      "decision": "unknown",
+      "rationale": "The offer, counter and closing worksheet show negotiations and preparation. None establishes that settlement took place."
+    },
+    {
+      "candidate": "DEMO-01",
+      "decision": "closed_document_supported",
+      "rationale": "The executed statement matches the buyer and property. Its dated settlement and price support the candidate outcome, independent transfer not checked."
+    },
+    {
+      "candidate": "DEMO-02",
+      "decision": "unknown",
+      "rationale": "The address repeats, but the party and event date differ. Keep this candidate separate."
+    }
+  ],
+  "counts": {
+    "sources": 5,
+    "candidates": 2,
+    "assertions": 21,
+    "reviewHistory": 3,
+    "candidateCorrections": 1,
+    "canonical": 0,
+    "settlementEvidence": 1,
+    "needsReview": 1
+  }
+}
